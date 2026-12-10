@@ -177,3 +177,9 @@ INFO  [TaskExecutor] Waiting for 12 active tasks to complete...
 INFO  [DataSource] Closed connection pool.
 INFO  [Main] user-research-skill stopped cleanly in 8 seconds.
 ```
+
+
+---
+Crafted with ❤️.
+If this project solves a problem for you, kindly leave a ⭐.
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

@@ -183,3 +183,10 @@ INFO  [Main] user-research-skill stopped cleanly in 8 seconds.
 Crafted with ❤️.
 If this project solves a problem for you, kindly leave a ⭐.
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
